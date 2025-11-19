@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pilih fokus assessment skill kamu - Web Development, UI/UX Design, Mobile Development, atau Data Analytics">
+    <title>Pilih Kategori - Vinix Skill Radar</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        .category-card {
+            transition: all 0.3s ease;
+        }
+        .category-card:hover {
+            transform: translateY(-8px);
+        }
+        .category-card.selected {
+            border: 3px solid #3B82F6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-white to-purple-50 min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white text-xl font-bold">V</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">Vinix Skill Radar</h1>
+                        <p class="text-xs text-gray-500">by Vinix Seven Aurum</p>
+                    </div>
+                </div>
+                
+                <a href="index.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition font-medium hover:text-white">
+                    <span class="arrow-left-icon"></span>
+                    Kembali ke Home
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <div class="inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                Step 1 of 3
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                Pilih Fokus Assessment Kamu
+            </h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Pilih kategori yang sesuai dengan minat karir kamu. Setiap kategori memiliki set skill yang berbeda.
+            </p>
+        </div>
+
+        <!-- Category Cards -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            
+            <!-- Web Development -->
+            <div class="category-card bg-white rounded-2xl shadow-lg p-8 cursor-pointer hover:shadow-2xl" 
+                 data-category="web-development">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-4xl">
+                            <i class="fa-solid fa-laptop-code text-4xl text-blue-600"></i>
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Web Development</h3>
+                    <p class="text-gray-600 text-sm mb-4">Frontend & Backend Development</p>
+                    
+                    <div class="w-full bg-gray-50 rounded-lg p-4 mb-4">
+                        <p class="text-xs text-gray-500 mb-2">Skills yang diukur:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">HTML</span>
+                            <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">CSS</span>
+                            <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">React</span>
+                            <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Laravel</span>
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">+5 more</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <span class="font-semibold text-blue-600">10 skills</span> • 
+                        <span>±12 menit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UI/UX Design -->
+            <div class="category-card bg-white rounded-2xl shadow-lg p-8 cursor-pointer hover:shadow-2xl" 
+                 data-category="ui-ux-design">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-pink-100 rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-4xl">
+                            <i class="fa-solid fa-palette text-4xl text-pink-500"></i>
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">UI/UX Design</h3>
+                    <p class="text-gray-600 text-sm mb-4">User Interface & Experience Design</p>
+                    
+                    <div class="w-full bg-gray-50 rounded-lg p-4 mb-4">
+                        <p class="text-xs text-gray-500 mb-2">Skills yang diukur:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-pink-100 text-pink-700 text-xs px-2 py-1 rounded">Figma</span>
+                            <span class="bg-pink-100 text-pink-700 text-xs px-2 py-1 rounded">UI Design</span>
+                            <span class="bg-pink-100 text-pink-700 text-xs px-2 py-1 rounded">UX Research</span>
+                            <span class="bg-pink-100 text-pink-700 text-xs px-2 py-1 rounded">Prototyping</span>
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">+3 more</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <span class="font-semibold text-pink-600">7 skills</span> • 
+                        <span>±10 menit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Development -->
+            <div class="category-card bg-white rounded-2xl shadow-lg p-8 cursor-pointer hover:shadow-2xl" 
+                 data-category="mobile-development">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-4xl">
+                            <i class="fa-solid fa-mobile-screen-button text-4xl text-blue-600"></i>
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Mobile Development</h3>
+                    <p class="text-gray-600 text-sm mb-4">iOS & Android App Development</p>
+                    
+                    <div class="w-full bg-gray-50 rounded-lg p-4 mb-4">
+                        <p class="text-xs text-gray-500 mb-2">Skills yang diukur:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded">React Native</span>
+                            <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded">Flutter</span>
+                            <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded">Mobile UI/UX</span>
+                            <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded">Firebase</span>
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">+1 more</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <span class="font-semibold text-green-600">5 skills</span> • 
+                        <span>±8 menit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Analytics -->
+            <div class="category-card bg-white rounded-2xl shadow-lg p-8 cursor-pointer hover:shadow-2xl" 
+                 data-category="data-analytics">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-amber-100 rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-4xl">
+                            <i class="fa-solid fa-chart-pie text-4xl text-green-600"></i>
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Data Analytics</h3>
+                    <p class="text-gray-600 text-sm mb-4">Data Analysis & Visualization</p>
+                    
+                    <div class="w-full bg-gray-50 rounded-lg p-4 mb-4">
+                        <p class="text-xs text-gray-500 mb-2">Skills yang diukur:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded">Excel</span>
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded">SQL</span>
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded">Python</span>
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded">Tableau</span>
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">+2 more</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <span class="font-semibold text-amber-600">6 skills</span> • 
+                        <span>±10 menit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- General Tech Skills -->
+            <div class="category-card bg-white rounded-2xl shadow-lg p-8 cursor-pointer hover:shadow-2xl md:col-span-2 lg:col-span-1" 
+                 data-category="general">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-4xl">
+                            <i class="fa-solid fa-rocket text-4xl text-purple-600"></i>
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">General Tech Skills</h3>
+                    <p class="text-gray-600 text-sm mb-4">Cross-functional Tech Skills</p>
+                    
+                    <div class="w-full bg-gray-50 rounded-lg p-4 mb-4">
+                        <p class="text-xs text-gray-500 mb-2">Skills yang diukur:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded">Problem Solving</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded">Git</span>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded">Communication</span>
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">+2 more</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-sm text-gray-500">
+                        <span class="font-semibold text-purple-600">5 skills</span> • 
+                        <span>±8 menit</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+            <button id="continueBtn" 
+                    class="w-full sm:w-auto bg-blue-600 text-white px-10 py-4 rounded-lg hover:bg-blue-700 transition font-semibold text-lg shadow-lg disabled:bg-gray-300 disabled:cursor-not-allowed disabled:shadow-none"
+                    disabled>
+                Lanjutkan ke Assessment
+                <span class="arrow-icon"></span>
+            </button>
+            <a href="index.html" class="w-full sm:w-auto text-center bg-white text-gray-700 px-10 py-4 rounded-lg hover:bg-gray-50 transition font-semibold text-lg border-2 border-gray-200">
+                Kembali
+            </a>
+        </div>
+
+        <!-- Info Box -->
+        <div class="mt-12 bg-blue-50 border-l-4 border-blue-600 p-6 rounded-lg max-w-3xl mx-auto">
+            <div class="flex items-start space-x-3">
+                <span class="text-2xl">
+                    <i class="fa-solid fa-lightbulb text-2xl text-yellow-400"></i>
+                </span>
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-2">Tips untuk Assessment yang Akurat:</h4>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>• Jawab dengan jujur sesuai kemampuan kamu saat ini</li>
+                        <li>• Tidak ada jawaban benar atau salah</li>
+                        <li>• Progress akan otomatis tersimpan jika kamu ingin lanjutkan nanti</li>
+                        <li>• Waktu assessment sekitar 10-15 menit</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-gray-200 py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-600">
+            <p>© 2025 PT Vinix Seven Aurum • Vinix Skill Radar</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    
+    <script>
+        let selectedCategory = null;
+
+        // Category card click handlers
+        document.querySelectorAll('.category-card').forEach(card => {
+            card.addEventListener('click', function() {
+                // Remove selected class from all cards
+                document.querySelectorAll('.category-card').forEach(c => {
+                    c.classList.remove('selected');
+                });
+                
+                // Add selected class to clicked card
+                this.classList.add('selected');
+                
+                // Store selected category
+                selectedCategory = this.dataset.category;
+                
+                // Enable continue button
+                document.getElementById('continueBtn').disabled = false;
+                
+                // Save to localStorage
+                saveToStorage('selectedCategory', selectedCategory);
+                
+                console.log('Selected category:', selectedCategory);
+            });
+        });
+
+        // Continue button
+        document.getElementById('continueBtn').addEventListener('click', function() {
+            if (selectedCategory) {
+                // Clear any previous assessment
+                clearStorage('currentAssessment');
+                
+                // Navigate to assessment page
+                navigateTo('assessment.html', { category: selectedCategory });
+            } else {
+                showToast('Silakan pilih kategori terlebih dahulu', 'warning');
+            }
+        });
+
+        // Check if there's a previously selected category
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedCategory = getFromStorage('selectedCategory');
+            if (savedCategory) {
+                const card = document.querySelector(`[data-category="${savedCategory}"]`);
+                if (card) {
+                    card.classList.add('selected');
+                    selectedCategory = savedCategory;
+                    document.getElementById('continueBtn').disabled = false;
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
